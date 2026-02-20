@@ -1,0 +1,58 @@
+html{
+    background-image: url(pictures/EARTH\ PIC.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+body{
+    background-color: aliceblue;
+    width: 90%;
+    max-width: 700px;
+    margin: 50pt auto;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 20px;
+    border-radius: 15px;
+}
+h1 , p{
+    text-align: center;
+    margin: auto;
+}
+label{
+    display: block;
+    margin: 1cm;
+}
+input,select {
+    display: block;
+    width: 90%;
+    font-size: 20px;
+    padding: 0.5cm;
+    background-color: rgb(247, 248, 248);
+    border: 1px solid cornsilk;
+    resize: vertical;
+    border-radius: 25px;
+}
+input[type=checkbox],input[type=radio]{
+    display: inline;
+    width: auto;
+}
+.inline-label{
+    display: inline;
+    width: auto;
+}
+option{
+    color: black;
+    background-color: whitesmoke;
+}
+select{
+    color: beige;
+}
+input[type=submit]:hover,
+input[type=reset]:focus{
+    outline: none;
+    background-color: darkcyan;
+}
+input[type=reset],
+input[type=submit]{
+    background-color:darkblue;
+    color: white;
+    border-radius: 10px;
+}
